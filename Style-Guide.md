@@ -14,14 +14,14 @@
   1. Application
 * Sort by alphabetical order within each group.
 
-**[⬆ back to top](#table-of-contents)**
+[⬆ back to top](#table-of-contents)
 
 ## Naming Variables
 * Always use sensible variable names.
 * Shorthand variable names need to be immediately recognizable.
 * One-letter variable names are acceptable in `for` loops (typically the first letter of the object being iterated over).
 
-**[⬆ back to top](#table-of-contents)**
+[⬆ back to top](#table-of-contents)
 
 ## Aligning Code
 * If it improves readability, then
@@ -29,13 +29,13 @@
   * align lines around `=`, or
   * align lines around `:`.
 
-**[⬆ back to top](#table-of-contents)**
+[⬆ back to top](#table-of-contents)
 
 ## Quotation Marks
 * Use single quotes in `.py` files and double otherwise.
 * Exception: Wrap `'` with double quotes and `"` with single quotes when referring to either character as a string.
 
-**[⬆ back to top](#table-of-contents)**
+[⬆ back to top](#table-of-contents)
 
 ## `models.py`
 * No space immediately before and after equals signs when defining field attributes.
@@ -46,7 +46,7 @@
   1.  `choices`
 * Always define a `verbose_name` for fields if possible, even when the default is the same as the desired.
 
-**[⬆ back to top](#table-of-contents)**
+[⬆ back to top](#table-of-contents)
 
 ## `.html`
 * Order element attributes in the following order:
@@ -55,4 +55,4 @@
   1. `id`
   1. `class`
 
-**[⬆ back to top](#table-of-contents)**
+[⬆ back to top](#table-of-contents)
