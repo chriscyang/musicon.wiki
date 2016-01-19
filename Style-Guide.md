@@ -24,8 +24,7 @@
 **[⬆ back to top](#table-of-contents)**
 
 ## Aligning Code
-- Break lines at , and align = or : if it improves readability.
-* If it improves readability,
+* If it improves readability, then
   * break lines at `,`,
   * align lines around `=`, or
   * align lines around `:`.
