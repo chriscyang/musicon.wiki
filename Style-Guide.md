@@ -9,9 +9,9 @@
 
 ## Import Statements
 * Group import statements in the following order, with each group separated by a blank line:
-  1. Python
-  1. Django
-  1. Application
+  * Python
+  * Django
+  * Application
 * Sort by alphabetical order within each group.
 
 [⬆ back to top](#table-of-contents)
@@ -40,19 +40,19 @@
 ## `models.py`
 * No space immediately before and after equals signs when defining field attributes.
 * Order field attributes in the following order:
-  1. `max_length`
-  1. `null`
-  1. `blank`
-  1.  `choices`
+  * `max_length`
+  * `null`
+  * `blank`
+  *  `choices`
 * Always define a `verbose_name` for fields if possible, even when the default is the same as the desired.
 
 [⬆ back to top](#table-of-contents)
 
 ## `.html`
 * Order element attributes in the following order:
-  1. `type`
-  1. `name`
-  1. `id`
-  1. `class`
+  * `type`
+  * `name`
+  * `id`
+  * `class`
 
 [⬆ back to top](#table-of-contents)
